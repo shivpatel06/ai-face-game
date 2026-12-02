@@ -1,14 +1,11 @@
 # AI Face Game
 
-Can you spot an AI-generated portrait without mistaking a real photograph for AI?
+Can you spot an AI-generated portrait without mistaking a real photograph for one?
 
-This browser game adapts a literature review on how people judge AI-generated faces and a research proposal on whether training helps. It is designed for classmates to play and discuss during a small-group workshop.
+AI Face Game is a browser game in development. It explores how people judge a portrait on its own and how their guesses change when they can compare two faces side by side.
 
-## Project scope
+## How it works
 
-- In the single-portrait round, players judge whether each image is a real photograph or an AI-generated portrait.
-- In the side-by-side round, players see one photograph and one generated portrait and select the photograph.
-- A personal results report shows each round's score and lets players revisit missed guesses. For single portraits, players can see both the generated images they missed and the real photos they labeled as AI.
-- Research on the website explains what published studies found and helps players interpret their own experience.
-
-[Gameplay decisions](GAMEPLAY.md)
+- **Single portrait.** Decide whether the image is a photograph or an AI-generated portrait.
+- **Side by side.** Compare two portraits and pick the photograph.
+- **Results.** Compare your scores and revisit missed guesses, including real photographs you identified as AI-generated.
