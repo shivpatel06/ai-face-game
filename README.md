@@ -2,10 +2,25 @@
 
 Can you spot an AI-generated portrait without mistaking a real photograph for one?
 
-AI Face Game is a browser game in development. It explores how people judge a portrait on its own and how their guesses change when they can compare two faces side by side.
+[Play the game](https://ai-face-game.vercel.app) or [try three guided examples](https://ai-face-game.vercel.app/practice).
 
-## How it works
+Choose either untimed round. In **Single portraits**, decide whether each of five faces is a photograph or AI-generated. In **Portrait pairs**, pick the photograph from five pairs. Rate your confidence before submitting each guess.
 
-- **Single portrait.** Decide whether the image is a photograph or an AI-generated portrait.
-- **Side by side.** Compare two portraits and pick the photograph.
-- **Results.** Compare your scores and revisit missed guesses, including real photographs you identified as AI-generated.
+Each round has its own score and missed-guess report. Open a round from the homepage to start, resume, or revisit its report. Replaying keeps your earlier scores for that round. The latest completed attempt has a detailed report until you replay. Progress stays in the current browser tab. Use **Start a new player session** when handing the device to someone else.
+
+The optional practice round gives immediate feedback on three examples. Those portraits are reserved for practice.
+
+## Run locally
+
+Use Node.js 22 LTS or later.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open [localhost:3000](http://localhost:3000). To run a production build, use `npm run build` followed by `npm start`.
+
+Built with Next.js, TypeScript and Tailwind CSS. Fonts and portraits are served locally.
+
+[Portrait credits and image sources](CREDITS.md)
